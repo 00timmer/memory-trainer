@@ -341,3 +341,24 @@ body { background: #f3f4f6; color: #111827; }
 .f2-choice .btn-f2-dont { border: 1px solid #f3c1bc; }
 .summary .controls button:nth-child(1), .summary .controls button:nth-child(4) { border: 1px solid #d1d5db; }
 .summary .controls button:nth-child(3) { border: 1px solid #f3c1bc; }
+
+/* ---------- 学习内容提取训练 ---------- */
+.rc-stage { display: flex; gap: 8px; margin: 14px 0 4px; }
+.rc-stage > div { flex: 1; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px 6px; text-align: center; }
+.rc-stage b { display: block; font-size: 24px; }
+.rc-stage span { display: block; font-size: 13px; font-weight: 600; margin-top: 2px; }
+.rc-stage i { display: block; font-size: 11px; color: #6b7280; font-style: normal; margin-top: 2px; }
+.rc-ta, .rc-in { width: 100%; box-sizing: border-box; background: #f1f3f6; color: #1f2329; border: 1px solid #d5d9e0;
+  border-radius: 10px; padding: 12px; font-size: 16px; line-height: 1.7; margin: 6px 0; font-family: inherit; }
+.rc-ta { resize: vertical; }
+.rc-fb { background: #fff8e6; border-radius: 10px; padding: 12px; font-size: 14px; line-height: 1.75; margin: 10px 0; }
+.rc-ok { text-align: center; font-size: 18px; font-weight: 700; color: #1e7b3e; margin: 14px 0 8px; }
+.rc-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 18px 16px; text-align: center; margin: 10px 0; }
+.rc-zh { font-size: 22px; font-weight: 600; line-height: 1.5; }
+.rc-en { font-size: 20px; color: #1a73e8; font-weight: 600; margin-top: 8px; }
+.rc-sit { font-size: 14px; color: #4b5563; margin-top: 10px; line-height: 1.6; }
+.rc-pill { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: #eef2f7; color: #4b5563; vertical-align: middle; }
+.rc-pill.rc-u { background: #fef3e2; color: #a15c00; }
+.rc-pill.rc-r { background: #e8f0fe; color: #1a56c4; }
+.rc-pill.rc-m { background: #e6f4ea; color: #1e7b3e; }
+.rc-mini { border: 1px solid #d5d9e0; background: #fff; border-radius: 8px; padding: 4px 10px; font-size: 13px; cursor: pointer; }

@@ -73,7 +73,10 @@ MT2.injectHome = function () {
       '<div class="d" id="mt-audio-desc">正在检测语音…</div></div>' +
     '<div class="dm-entry" onclick="MT2.startBaseline()">' +
       '<div class="t">📏 标准化基线测试</div>' +
-      '<div class="d" id="mt-bl-desc">固定条件，7/30/90 天重跑才可比</div></div>';
+      '<div class="d" id="mt-bl-desc">固定条件，7/30/90 天重跑才可比</div></div>' +
+    '<div class="dm-entry" onclick="MT2.startRecall()">' +
+      '<div class="t">📝 学习内容提取训练</div>' +
+      '<div class="d" id="mt-rc-desc">读过学过的东西：先不看，自己想起来</div></div>';
   modes.insertBefore(dmWrap, card.nextSibling);
 
   // 原有模式折叠
